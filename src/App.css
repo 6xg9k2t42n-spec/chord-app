@@ -1,0 +1,123 @@
+/* GLOBAL FONT */
+* {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  box-sizing: border-box;
+}
+
+/* MAIN APP WRAPPER */
+.App {
+  height: 100vh;
+  width: 100vw;
+  position: relative;
+  overflow: hidden;
+}
+
+/* BEAUTIFUL BLUE → TEAL GRADIENT BACKGROUND */
+.gradient-bg {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(135deg, #3fa9f5, #4bd3c1 60%);
+  z-index: -1;
+}
+
+/* FLOATING GLASS PANEL */
+.glass-panel {
+  width: 90%;
+  max-width: 520px;
+  margin: 50px auto;
+  padding: 26px;
+  background: rgba(255, 255, 255, 0.22);
+  border-radius: 28px;
+  backdrop-filter: blur(18px);
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.18);
+  text-align: center;
+}
+
+/* TITLE */
+.title {
+  font-size: 32px;
+  font-weight: 600;
+  color: white;
+  margin-bottom: 20px;
+}
+
+/* INPUT FIELD */
+.input {
+  width: 100%;
+  padding: 14px 18px;
+  margin-bottom: 15px;
+  border-radius: 18px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  background: rgba(255, 255, 255, 0.75);
+  box-shadow: inset 0 0 12px rgba(0, 0, 0, 0.1);
+}
+
+/* BUTTON */
+.analyze-btn {
+  width: 100%;
+  padding: 13px;
+  background: linear-gradient(135deg, #34d0ff, #2bc7a6);
+  border: none;
+  border-radius: 18px;
+  color: white;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: 0.2s;
+}
+
+.analyze-btn:hover {
+  transform: scale(1.03);
+}
+
+/* LOADING */
+.loading {
+  font-size: 18px;
+  color: white;
+  margin: 10px 0;
+}
+
+/* BARS LAYOUT */
+.bars-container {
+  margin-top: 20px;
+}
+
+.bar-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+/* EACH BAR */
+.bar {
+  background: rgba(255, 255, 255, 0.85);
+  padding: 12px;
+  border-radius: 14px;
+  min-height: 50px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* SINGLE CHORD CENTERED */
+.bar.single {
+  justify-content: center;
+  text-align: center;
+}
+
+/* MULTIPLE CHORDS LEFT / SPACED */
+.bar.multi {
+  justify-content: space-between;
+}
+
+/* CHORD TEXT */
+.chord {
+  color: #0f3c4c;
+}
